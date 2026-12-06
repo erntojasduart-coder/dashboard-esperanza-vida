@@ -4,7 +4,7 @@ Dashboard interactivo en Streamlit sobre la esperanza de vida en 183 países ent
 Proyecto de la **Tarea 4 – Comunicación de resultados mediante dashboard interactivo** del curso
 *Programación para el análisis de datos* (UNAD).
 
-**Dashboard publicado:** [ENLACE_DASHBOARD]
+**Dashboard publicado:** https://esperanza-vida-dashboard-t4.streamlit.app/
 
 ## Descripción del proyecto
 
